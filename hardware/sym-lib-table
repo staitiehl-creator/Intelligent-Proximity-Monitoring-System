@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "CustomSensors1") (type "KiCad") (uri "${KIPRJMOD}/CustomSensors1.kicad_sym") (options "") (descr ""))
+)

@@ -1,0 +1,17 @@
+# macOS system files
+.DS_Store
+
+# KiCad temporary and backup files
+*.kicad_prl
+*.bak
+*.lck
+*-backups/
+.history/
+~*.kicad_sch.lck
+
+# Editor settings
+.vscode/
+
+# Temporary Excel files
+~$*.xlsx
+*.inspect.ndjson
