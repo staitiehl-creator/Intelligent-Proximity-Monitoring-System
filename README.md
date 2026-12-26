@@ -103,6 +103,10 @@ These results characterize a small bench experiment with nominal reference dista
 
 ## Demonstration and reproduction
 
+
+https://github.com/user-attachments/assets/bdcf3049-c589-48fd-ad7b-61278f93d2d7
+
+
 [Watch the physical prototype and simultaneous Serial Monitor demonstration](demo/Proximity_System_Demonstration.MP4).
 
 1. Assemble the circuit using the pin assignments and wiring diagram above.
